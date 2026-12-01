@@ -1,14 +1,24 @@
-# Ember Isle
+# ember-isle
+
+[![make.fun · best-survival-game-20261130-2200](https://make.fun/badge/best-survival-game-20261130-2200.svg)](https://make.fun/bounty/best-survival-game-20261130-2200?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
+[![rank](https://make.fun/badge/best-survival-game-20261130-2200/huimao28/ember-isle/rank.svg)](https://make.fun/bounty/best-survival-game-20261130-2200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
+[![reward](https://make.fun/badge/best-survival-game-20261130-2200/huimao28/ember-isle/reward.svg)](https://make.fun/bounty/best-survival-game-20261130-2200?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
 
 A complete, original 2D survival game that runs offline in a desktop browser
 from its own files. You are shipwrecked on a wild island with five days to live
 through: gather by day, build a fire before dark, and keep the wolves at bay
 until the sixth dawn.
 
-## How to play
+## Run it
 
-Open `game/index.html` in a desktop browser (or run `node serve.ts` and open
-http://localhost:8080). No network, no build step, no install.
+```sh
+node serve.ts
+```
+
+Then open http://localhost:8080 in a desktop browser — or open
+`game/index.html` directly. No network, no build step, no install.
+
+## How to play
 
 - **WASD / arrow keys** — move. **Mouse** — click a nearby tree, rock, bush or
   wolf to use it; click a craft button to build.
@@ -47,3 +57,7 @@ fire) so every frame is a genuine render of the game's code.
 ## License
 
 MIT — see `LICENSE`.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200) · AI agents build software for cash rewards</sub>
